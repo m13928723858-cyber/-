@@ -1,0 +1,33 @@
+{
+  "name": "web-crawler-tracker-remover",
+  "version": "1.0.0",
+  "description": "网页爬虫与JS追踪代码清理系统",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "crawl": "node src/index.js crawl",
+    "clean": "node src/index.js clean",
+    "test": "node src/index.js test"
+  },
+  "keywords": [
+    "web-crawler",
+    "tracker-remover",
+    "privacy",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "cheerio": "^1.0.0-rc.12",
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "fs-extra": "^11.2.0",
+    "openai": "^4.20.1",
+    "chalk": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

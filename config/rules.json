@@ -1,0 +1,214 @@
+{
+  "rules": [
+    {
+      "name": "Google Analytics",
+      "type": "analytics",
+      "patterns": [
+        "google-analytics.com",
+        "googletagmanager.com",
+        "gtag",
+        "ga(",
+        "_gaq",
+        "analytics.js",
+        "gtm.js"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "Google Tag Manager",
+      "type": "tag_manager",
+      "patterns": [
+        "googletagmanager.com/gtm.js",
+        "GTM-",
+        "dataLayer",
+        "dataLayer.push",
+        "window[l]=window[l]||[]",
+        "gtm.start",
+        "gtm.js"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "Facebook Pixel",
+      "type": "social_tracking",
+      "patterns": [
+        "facebook.com/tr",
+        "connect.facebook.net",
+        "fbq(",
+        "_fbq"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "Cloudflare Beacon",
+      "type": "performance_tracking",
+      "patterns": [
+        "cloudflareinsights.com",
+        "beacon.min.js",
+        "data-cf-beacon",
+        "cf-beacon"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "Hotjar",
+      "type": "heatmap_tracking",
+      "patterns": [
+        "hotjar.com",
+        "static.hotjar.com",
+        "script.hotjar.com",
+        "_hjSafeContext",
+        "hjSafeContext"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "Everflow Tracking",
+      "type": "affiliate_tracking",
+      "patterns": [
+        "everflow",
+        "everflow.js",
+        "everflow-script",
+        "EF.conversion",
+        "window.EF",
+        ".com/scripts/sdk/everflow.js",
+        "jqqzm8trk.com",
+        "c6orlterk.com",
+        "g3jnvhtrk.com"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "Convert Experiments",
+      "type": "ab_testing",
+      "patterns": [
+        "convertexperiments.com",
+        "cdn-4.convertexperiments.com",
+        "convert.com"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "Affiliate Tracking iframes",
+      "type": "affiliate_tracking",
+      "patterns": [
+        "iframe-nova-everflow",
+        "iframe.*everflow",
+        "EF.conversion"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "百度统计",
+      "type": "analytics",
+      "patterns": [
+        "hm.baidu.com",
+        "hmcdn.baidu.com",
+        "_hmt"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "腾讯统计",
+      "type": "analytics",
+      "patterns": [
+        "tajs.qq.com",
+        "pingjs.qq.com",
+        "mta.qq.com"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "CNZZ统计",
+      "type": "analytics",
+      "patterns": [
+        "cnzz.com",
+        "umeng.com"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "通用Cookie追踪",
+      "type": "cookie_tracking",
+      "patterns": [
+        "document.cookie",
+        "localStorage.setItem",
+        "sessionStorage.setItem"
+      ],
+      "action": "analyze",
+      "priority": 2
+    },
+    {
+      "name": "WP Rocket LazyLoad",
+      "type": "optimization",
+      "patterns": [
+        "RocketLazyLoadScripts",
+        "rocketlazyloadscript",
+        "rocket-lazyload",
+        "nowprocket",
+        "lazyLoadOptions",
+        "lazyLoadThumb",
+        "RocketElementorPreload",
+        "rocket_beacon_data"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "Google DoubleClick",
+      "type": "advertising",
+      "patterns": [
+        "doubleclick.net",
+        "googlesyndication.com",
+        "adsbygoogle"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "Microsoft Clarity",
+      "type": "heatmap_tracking",
+      "patterns": [
+        "clarity.ms",
+        "clarity-ms",
+        "window.clarity"
+      ],
+      "action": "remove",
+      "priority": 1
+    },
+    {
+      "name": "Facebook Events",
+      "type": "social_tracking",
+      "patterns": [
+        "facebook.net/fbevents",
+        "fbevents.js",
+        "fbq('init'",
+        "fbq(\"init\""
+      ],
+      "action": "remove",
+      "priority": 1
+    }
+  ],
+  "whitelist": [
+    "jquery",
+    "bootstrap",
+    "popper",
+    "@popperjs",
+    "vue",
+    "react",
+    "angular",
+    "__next_f",
+    "self.__next_f"
+  ]
+}

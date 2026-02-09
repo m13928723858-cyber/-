@@ -1,0 +1,11 @@
+# 示例URL列表
+# 每行一个URL，以 # 开头的行为注释
+
+# 新闻网站
+https://www.example.com
+
+# 博客网站
+https://blog.example.com
+
+# 电商网站
+https://shop.example.com
